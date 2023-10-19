@@ -1,0 +1,1 @@
+Aqui você encontrará todos os diagramas criados pelo grupo para a representação visual do projeto em suas diversas diretrizes.
