@@ -1,4 +1,4 @@
-# Wiki
+# [Wiki](https://github.com/g12-4soat/tech-lanches/wiki)
 
 - [[Home]]
 
