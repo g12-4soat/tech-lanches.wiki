@@ -7,7 +7,7 @@ Aqui você encontrará diversos tipos de informações complementares para o pro
 ## O Grupo
 **Instituição**: [FIAP](https://www.fiap.com.br/)
 
-**Curso**: [Pós Graduação Lato Sensu em Software Architecture](https://postech.fiap.com.br/curso/software-architecture/)
+**Curso**: [Software Architecture - Pós Graduação Lato Sensu](https://postech.fiap.com.br/curso/software-architecture/)
 
 **Turma**: 4SOAT
 
