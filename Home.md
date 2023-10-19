@@ -5,11 +5,13 @@ Bem vindo a nossa wiki!
 Aqui você encontrará diversos tipos de informações complementares para o projeto contido nesse repositório.
 
 ## O Grupo
-**Curso**: [Software Architecture](https://postech.fiap.com.br/curso/software-architecture/)
+**Instituição**: [FIAP](https://www.fiap.com.br/)
 
-**Nome do Grupo**: G12
+**Curso**: [Pós Graduação Lato Sensu em Software Architecture](https://postech.fiap.com.br/curso/software-architecture/)
 
 **Turma**: 4SOAT
+
+**Nome do Grupo**: G12
 
 ### Integrantes
 
