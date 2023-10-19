@@ -1,4 +1,4 @@
-# TechLanches ‐ Grupo 012 ‐ 4SOAT
+# TechLanches ‐ Grupo 12 ‐ 4SOAT
 
 Bem vindo a nossa wiki!
 
