@@ -2,7 +2,7 @@
 
 - [[Home]]
 
-## Documentação
+## [[Documentação]]
 
 - [[Diagramas]]
   - [[Event Storming]]
