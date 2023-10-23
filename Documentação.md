@@ -4,7 +4,27 @@ Aqui você encontrará em detalhes a documentação do grupo e do trabalho desen
 
 Tech Challenge é o projeto do curso que englobará os conhecimentos obtidos em todas as disciplinas de cada fase. Esta é uma atividade que, em princípio, deve ser desenvolvida em grupo.
 
+## Linguagens, Frameworks e Tecnologias
+Para a construção do projeto, foram escolhidos pelo grupo as seguintes linguagens, frameworks e tecnologias para o desenvolvimento do projeto:
+
+* C#
+* .NET
+* EF Core
+* NSubstitute
+* xUnit
+* Mapster
+* MediatR
+* MSSQL Server
+
+# Fases do projeto
+O projeto será composto de 5 fases onde o grupo terá que aplicar os conhecimento adquiridos durante o curso e enviá-lo para avaliação ao final de cada fase.
+
 ## Fase 01
+* Documentação e DDD (Domain-Driven Design)
+* Arquitetura Hexagonal (Ports and Adapters)
+* Aplicação Monolítica (API)
+* Docker Container e Orquestração via Docker-Compose
+
 ## Fase 02
 ## Fase 03
 ## Fase 04
