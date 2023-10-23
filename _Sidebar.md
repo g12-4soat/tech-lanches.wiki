@@ -5,4 +5,3 @@
 ## [[Documentação]]
 
 - [[Diagramas]]
-  - [[Event Storming]]
