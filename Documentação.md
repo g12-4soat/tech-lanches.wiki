@@ -25,6 +25,8 @@ O projeto será composto de 5 fases onde o grupo terá que aplicar os conhecimen
 * Aplicação Monolítica (API)
 * Docker Container e Orquestração via Docker-Compose
 
+Entrega: [Fase 1](https://github.com/g12-4soat/tech-lanches/tree/Fase1)
+
 ## Fase 02
 ## Fase 03
 ## Fase 04
