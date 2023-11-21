@@ -28,6 +28,10 @@ O projeto será composto de 5 fases onde o grupo terá que aplicar os conhecimen
 Entrega: [Fase 1](https://github.com/g12-4soat/tech-lanches/tree/Fase1)
 
 ## Fase 02
+* Kubernetes
+* Clean Architecture
+* Clean Code
+
 ## Fase 03
 ## Fase 04
 ## Fase 05
