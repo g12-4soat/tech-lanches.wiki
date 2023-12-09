@@ -32,6 +32,8 @@ Entrega: [Fase 1](https://github.com/g12-4soat/tech-lanches/tree/Fase1)
 * Clean Architecture
 * Clean Code
 
+Em Desenvolvimento ...
+
 ## Fase 03
 ## Fase 04
 ## Fase 05
